@@ -26,7 +26,6 @@ A proposta é transformar dados em informações estratégicas, apoiando a compr
 - Databricks Genie (Análise conversacional dos dados)
 - GitHub (Versionamento e documentação)
 
-```
 
 ## Etapas do desenvolvimento
 
