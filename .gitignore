@@ -1,0 +1,27 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Ambientes virtuais
+venv/
+.venv/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.log
+*.tmp
+
+# Dados locais - revisar antes de publicar
+data/raw/
+data/interim/
