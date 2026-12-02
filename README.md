@@ -26,29 +26,6 @@ A proposta é transformar dados em informações estratégicas, apoiando a compr
 - Databricks Genie (Análise conversacional dos dados)
 - GitHub (Versionamento e documentação)
 
-## Estrutura do projeto
-
-```text
-datathon-passos-magicos/
-│
-├── README.md
-├── .gitignore
-│
-├── docs/
-│   ├── README.md
-│   ├── regras_negocio.md
-│   ├── dicionario_metricas.md
-│   └── arquitetura.md
-│
-├── notebooks/
-│
-├── sql/
-│
-├── dashboard/
-│
-├── genie/
-│
-└── presentation/
 ```
 
 ## Etapas do desenvolvimento
