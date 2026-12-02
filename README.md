@@ -20,9 +20,9 @@ A proposta é transformar dados em informações estratégicas, apoiando a compr
 
 - Databricks (Ambiente de desenvolvimento e processamento)
 - Python (Análise e manipulação de dados)
-- SQL (Processamento e transformação distribuída)
-- PySpark (Consultas, métricas e validações)
-- Databricks AI/BI Dashboard (Construção do dashboard)
+- SQL (Consultas, métricas e validações)
+- PySpark (Processamento e transformação distribuída)
+- Databricks AI/BI Dashboard (Construção do dashboard) 
 - Databricks Genie (Análise conversacional dos dados)
 - GitHub (Versionamento e documentação)
 
