@@ -1,7 +1,6 @@
 # Evidências de validação
 
 Prints das validações executadas no Databricks (esquema `workspace.passos_magicos`).
-Os prints devem conter apenas contagens e nomes de colunas, sem dados individuais de alunos.
 
 | Arquivo | O que comprova |
 |---|---|
